@@ -1,4 +1,4 @@
-## `Orbit(this).createActivator([ModulesOrProxys])`
+## `Orbit(this).createActivator([ModuleProxy])`
 
 #### Description:
 
