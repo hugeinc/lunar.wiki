@@ -1,7 +1,7 @@
 **v0.4.0**
 
 ## Orbit()
-In order to use Orbit, you need to call its function. For example:
+In order to use Orbit, you need to call its function and then one of its exposed methods. For example:
 
 ```javascript
 Orbit(Component).createModule();
