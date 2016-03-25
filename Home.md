@@ -4,4 +4,4 @@ When you use Orbit, there are 3 main things you can do:
 2. Create an activator, where you will call your module actions and get responses.
 3. Optionally create a proxy, where you can intercept your calls and add middlewares.
 
-[Go to the API](https://github.com/hugeinc/orbit/wiki/API) for more details.
+See how to [Get Started](https://github.com/hugeinc/orbit/wiki/1.-Getting-Started) or [Go to the API](https://github.com/hugeinc/orbit/wiki/API) for more details.
